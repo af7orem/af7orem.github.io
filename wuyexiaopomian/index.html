@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜消魄免_午夜消魄免下载_午夜消魄免攻略</title>
+<meta name="description" content="午夜消魄免是一款主打夜间沉浸体验的都市解谜游戏，本站提供午夜消魄免玩法解析、攻略路线、角色图鉴与更新资讯。">
+<meta name="keywords" content="午夜消魄免,午夜消魄免下载,午夜消魄免攻略">
+<meta name="author" content="午夜消魄免">
+<link rel="canonical" href="https://www.midnightxiaopo.example/">
+<meta property="og:title" content="午夜消魄免_午夜消魄免下载_午夜消魄免攻略">
+<meta property="og:description" content="午夜消魄免夜间沉浸解谜游戏，提供玩法解析、攻略路线与最新资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "午夜消魄免",
+  "url": "https://www.midnightxiaopo.example/",
+  "description": "午夜消魄免品牌官网，提供午夜消魄免攻略、下载与角色图鉴。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "午夜消魄免工作室",
+    "foundingDate": "2024"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.midnightxiaopo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12141f;
+  --ink-soft:#1b1e2e;
+  --panel:#20243a;
+  --line:#2e3450;
+  --text:#e6e8f5;
+  --text-dim:#a3a9c9;
+  --accent:#7b5cff;
+  --accent-2:#25d0b4;
+  --accent-3:#ff6b9d;
+  --radius:14px;
+  --shadow:0 18px 40px rgba(6,8,18,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(900px 520px at 88% -8%, rgba(123,92,255,.22), transparent 60%),
+    radial-gradient(760px 480px at 4% 12%, rgba(37,208,180,.15), transparent 62%),
+    var(--ink);
+  color:var(--text);
+  line-height:1.8;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--text-dim)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(123,92,255,.45);color:#fff}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:120}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  backdrop-filter:blur(14px);
+  background:rgba(18,20,31,.82);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:1px;
+  color:#fff;white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;font-size:.8rem;color:#0b0d16;font-weight:900;
+  box-shadow:0 0 0 1px rgba(255,255,255,.12) inset;
+}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--text-dim);transition:.25s;
+}
+nav a:hover,nav a:focus-visible{color:#fff;background:rgba(123,92,255,.18)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:clamp(120px,22vw,220px);
+  padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--ink-soft);color:var(--text);
+  font-size:.9rem;transition:.25s;
+}
+.search-box input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(123,92,255,.22);outline:none}
+.menu-btn{
+  display:none;background:var(--ink-soft);border:1px solid var(--line);
+  color:var(--text);border-radius:10px;padding:.42rem .7rem;font-size:1rem;
+}
+
+/* 英雄区 */
+.hero{
+  position:relative;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.34rem .9rem;border-radius:999px;font-size:.82rem;
+  background:rgba(37,208,180,.14);color:var(--accent-2);
+  border:1px solid rgba(37,208,180,.35);margin-bottom:1rem;
+}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent-2);display:block;animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+.hero h1 span{
+  background:linear-gradient(92deg,var(--accent-2),var(--accent),var(--accent-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 .4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),#9d7bff);color:#fff;box-shadow:0 12px 28px rgba(123,92,255,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(123,92,255,.5)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent-2);color:var(--accent-2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.stat b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.5px}
+.stat span{font-size:.82rem;color:var(--text-dim)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  background:var(--panel);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-visual:hover img{transform:scale(1.05)}
+.hero-visual::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 45%,rgba(10,12,22,.85));
+}
+.visual-cap{position:absolute;left:1.1rem;right:1.1rem;bottom:1rem;z-index:2}
+.visual-cap strong{display:block;color:#fff;font-size:1rem}
+.visual-cap small{color:var(--text-dim);font-size:.8rem}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;position:relative}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .tag{
+  font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent-2);font-weight:700;
+}
+.sec-head p{margin-top:.5rem}
+.card{
+  background:linear-gradient(180deg,rgba(32,36,58,.94),rgba(24,27,44,.94));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.3s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(123,92,255,.6);box-shadow:var(--shadow)}
+
+/* 玩法卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  font-size:1.15rem;margin-bottom:.9rem;
+  background:rgba(123,92,255,.16);border:1px solid rgba(123,92,255,.35);
+}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;
+  background:var(--ink-soft);border:1px solid var(--line);color:var(--text-dim);transition:.25s;
+}
+.chip:hover{color:#fff;border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--accent),#9d7bff);color:#fff;border-color:transparent}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem}
+.guide{display:flex;flex-direction:column;gap:.7rem}
+.guide-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.guide .meta{display:flex;justify-content:space-between;font-size:.78rem;color:var(--text-dim)}
+.guide h3{margin:0;font-size:1.05rem;color:#fff}
+.guide-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:none;border:none;
+  color:var(--text-dim);font-size:.84rem;padding:.2rem .1rem;transition:.2s;
+}
+.like-btn:hover{color:var(--accent-3)}
+.like-btn.active{color:var(--accent-3)}
+.fav-btn{background:none;border:1px solid var(--line);border-radius:999px;color:var(--text-dim);font-size:.8rem;padding:.25rem .7rem;transition:.2s}
+.fav-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.fav-btn.active{background:rgba(37,208,180,.18);border-color:var(--accent-2);color:var(--accent-2)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--text-dim);padding:2rem 0}
+
+/* 角色/图鉴 */
+.char-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem}
+.char{overflow:hidden;padding:0}
+.char img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.char-body{padding:1rem}
+.char-body h3{margin-bottom:.2rem;color:#fff;font-size:1.02rem}
+.char-body p{font-size:.85rem;margin:0}
+.char-tag{display:inline-block;font-size:.72rem;padding:.15rem .55rem;border-radius:999px;background:rgba(255,107,157,.15);color:var(--accent-3);margin-bottom:.5rem}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:1.6fr 1fr;gap:1.2rem}
+.news-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:.8rem;color:var(--accent-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.news-item h3{font-size:1rem;margin:0 0 .2rem;color:#fff}
+.news-item p{margin:0;font-size:.86rem}
+.side-card{display:flex;flex-direction:column;gap:.8rem}
+.side-card .row{display:flex;justify-content:space-between;align-items:center;font-size:.88rem;padding:.55rem 0;border-bottom:1px dashed var(--line)}
+.side-card .row:last-child{border-bottom:none}
+.side-card .row span{color:var(--text-dim)}
+.side-card .row b{color:var(--accent-2)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--ink-soft);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;color:#fff;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;font-weight:600;
+}
+.faq-q .arrow{transition:transform .3s;color:var(--accent-2)}
+.faq-item[open] .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.2rem 1.1rem;font-size:.9rem}
+.faq-item summary{list-style:none;cursor:pointer}
+.faq-item summary::-webkit-details-marker{display:none}
+
+/* 行动区 */
+.cta-band{
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  background:linear-gradient(120deg,rgba(123,92,255,.28),rgba(37,208,180,.2));
+  border:1px solid rgba(123,92,255,.4);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+
+/* 页脚 */
+footer{background:var(--ink-soft);border-top:1px solid var(--line);padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{font-size:.86rem;color:var(--text-dim);margin-bottom:.45rem}
+.foot-grid a:hover{color:var(--accent-2)}
+.copyright{margin-top:1.8rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8rem;color:var(--text-dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.socials{display:flex;gap:.6rem;margin-top:.9rem}
+.socials button{background:var(--panel);border:1px solid var(--line);color:var(--text-dim);border-radius:9px;padding:.32rem .7rem;font-size:.8rem;transition:.25s}
+.socials button:hover{color:var(--accent-2);border-color:var(--accent-2)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:min(4vw,28px);bottom:26px;z-index:90;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--panel);color:var(--text);font-size:1.05rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(20,22,36,.96);border:1px solid var(--accent);
+  color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:130;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(6,8,18,.72);backdrop-filter:blur(4px);
+  display:grid;place-items:center;z-index:140;opacity:0;pointer-events:none;transition:.3s;padding:1rem;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  width:min(460px,92vw);background:var(--panel);border:1px solid var(--line);
+  border-radius:18px;padding:1.6rem;box-shadow:var(--shadow);transform:translateY(14px);transition:.3s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.5rem;color:#fff}
+.modal-close{float:right;background:none;border:none;color:var(--text-dim);font-size:1.2rem;line-height:1}
+.modal-close:hover{color:var(--accent-3)}
+.modal form{display:flex;flex-direction:column;gap:.7rem;margin-top:1rem}
+.modal textarea,.modal input{
+  width:100%;background:var(--ink-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.6rem .8rem;color:var(--text);font:inherit;font-size:.9rem;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(123,92,255,.2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:rgba(18,20,31,.98);
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 .9rem;
+  }
+  nav ul.open{max-height:420px;padding:.6rem .9rem 1rem}
+  nav a{padding:.7rem .6rem;border-radius:8px}
+  .menu-btn{display:block}
+  .search-box input{width:110px}
+  .grid-3{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:520px){
+  .logo{font-size:1rem}
+  .search-box{display:none}
+  .btn{padding:.62rem 1.05rem;font-size:.88rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="午夜消魄免 首页">
+      <span class="logo-mark">午</span>午夜消魄免
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">玩法概览</a></li>
+        <li><a href="#guides">攻略路线</a></li>
+        <li><a href="#chars">角色图鉴</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索攻略</label>
+        <input id="searchInput" type="search" placeholder="搜索攻略关键词…" autocomplete="off">
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker"><i></i>2026 冬季版本 · 现已开放</span>
+        <h1>午夜消魄免 —— 在城市入梦之前，<span>解开最后一层夜色</span></h1>
+        <p>午夜消魄免是一款专注夜间沉浸体验的都市解谜游戏。它把二十四点到凌晨三点的空街、便利店的冷白灯光、末班地铁的广播，折叠成一整套可交互的谜题。你可以独自推理，也可以邀请朋友联手，在限定时段内逐步清除夜色中的“魄”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看午夜消魄免攻略</a>
+          <a class="btn btn-ghost" href="#about">了解午夜消魄免玩法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>42</b><span>可探索场景</span></div>
+          <div class="stat"><b>18</b><span>主线谜题章</span></div>
+          <div class="stat"><b>96%</b><span>玩家好评率</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="午夜消魄免夜城街道与霓虹灯光场景">
+        <figcaption class="visual-cap">
+          <strong>夜城 · 三号街区</strong>
+          <small>午夜消魄免主线第一章的起点场景，也是多数玩家首次解谜的地方。</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 玩法概览 -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Gameplay</span>
+        <h2>午夜消魄免的核心玩法</h2>
+        <p>午夜消魄免不是一款依赖手速的对抗游戏，它更像一场与时间并肩行走的静默推理。所有机制围绕“观察—记录—还原”三步展开，玩家在每次深夜关卡中收集线索碎片，拼合出完整事件链，从而完成一次消魄。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">🌙</div>
+          <h3>时段限制机制</h3>
+          <p>午夜消魄免的每一关都绑定真实的时间刻度。玩家在 00:00 到 03:00 之间的不同节点进入场景，会看到不同的光影、人流与广播内容。错过窗口的线索不会消失，但会改变排列顺序，迫使玩家重新规划路线。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">🔍</div>
+          <h3>线索拼合系统</h3>
+          <p>散落在便利店小票、地铁广告牌、公寓门口的信件与路灯编号中。午夜消魄免的线索具有双向关联，任意两条线索都可能触发新的观察点，因此走错顺序并不会让流程卡死，只会得到另一种叙事分支。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">🧩</div>
+          <h3>魄体还原</h3>
+          <p>这是午夜消魄免最具辨识度的玩法。玩家需要把收集到的碎片按情感浓度与时间顺序排列，还原出一个可被“消去”的魄体形态，成功后场景会亮起一段短暂的暖光，作为进度确认。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">🤝</div>
+          <h3>双人联机协作</h3>
+          <p>午夜消魄免支持一名玩家负责观察场景，另一名负责记录与推演。两人的视角信息并不完全重合，需要通过语音或者标记系统交换，才可能在同一轮深夜时段内完成高难度谜题。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">📓</div>
+          <h3>手札与图鉴</h3>
+          <p>所有完成或搁置的谜题都会记录进午夜消魄免的手札系统。手札会保存线索的原始位置与玩家的推理笔迹，方便在下一次夜间登录时快速接续，也便于整理出一条完整的个人攻略路线。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">🎧</div>
+          <h3>声音指引</h3>
+          <p>环境音并非装饰。午夜消魄免中的脚步声方向、空调外机节奏、虫鸣间隔都承载信息。开启立体声耳机后，玩家可以仅凭声音判断某个观察点是否已解锁，这是许多速通玩家偏爱的解题路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略路线 -->
+  <section id="guides">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Guides</span>
+        <h2>午夜消魄免攻略路线与实用技巧</h2>
+        <p>以下内容按阶段划分，覆盖午夜消魄免从新手入门到高难速通的常见问题。点击下方标签可筛选不同阶段的攻略条目，搜索框同样支持按标题或简介实时过滤。</p>
+      </div>
+      <div class="filters" role="group" aria-label="攻略分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="新手指引" aria-pressed="false">新手指引</button>
+        <button class="chip" data-filter="谜题解析" aria-pressed="false">谜题解析</button>
+        <button class="chip" data-filter="速通进阶" aria-pressed="false">速通进阶</button>
+        <button class="chip" data-filter="联机配合" aria-pressed="false">联机配合</button>
+      </div>
+
+      <div class="guide-grid" id="guideGrid">
+        <article class="card guide" data-cat="新手指引" data-title="午夜消魄免第一夜开场流程梳理">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1522069213448-443a614da9b6?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免新手第一夜场景与街灯指引">
+          <div class="meta"><span>新手指引</span><span>约 6 分钟</span></div>
+          <h3>午夜消魄免第一夜开场流程梳理</h3>
+          <p>从进入三号街区开始，按街灯编号顺序记录三条基础线索，避免在便利店门口反复徘徊浪费时间。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="128">♡ <span>128</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="谜题解析" data-title="小票日期谜题的三种解法对比">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免便利店小票线索细节">
+          <div class="meta"><span>谜题解析</span><span>约 8 分钟</span></div>
+          <h3>午夜消魄免小票日期谜题的三种解法对比</h3>
+          <p>便利店小票上的时间差是最容易卡关的地点，本文对比了顺序法、差值法与逆向回溯法的效率。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="94">♡ <span>94</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="速通进阶" data-title="两小时主线速通的路线压缩">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1500817487388-039e623edc21?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免地铁末班车场景速通路线">
+          <div class="meta"><span>速通进阶</span><span>约 11 分钟</span></div>
+          <h3>午夜消魄免两小时主线速通的路线压缩</h3>
+          <p>把地铁末班广播与公寓门禁两段并行处理，可稳定压缩约二十分钟，但需要对时段窗口非常熟悉。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="76">♡ <span>76</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="联机配合" data-title="双人视角差异的分工建议">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免双人合作观察场景">
+          <div class="meta"><span>联机配合</span><span>约 7 分钟</span></div>
+          <h3>午夜消魄免双人视角差异的分工建议</h3>
+          <p>一人专盯光影变化，一人负责整理手札笔迹，是多数高分队伍验证过的最稳定分工方式。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="61">♡ <span>61</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="谜题解析" data-title="路灯编号与广告牌之间的隐藏关联">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免路灯编号谜题夜景">
+          <div class="meta"><span>谜题解析</span><span>约 9 分钟</span></div>
+          <h3>午夜消魄免路灯编号与广告牌的隐藏关联</h3>
+          <p>编号末位与广告牌内容存在映射关系，掌握后可以把该段的解法变成一种条件反射。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="88">♡ <span>88</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide" data-cat="新手指引" data-title="手札记录格式的推荐写法">
+          <img class="guide-img" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="午夜消魄免手札记录与笔迹整理">
+          <div class="meta"><span>新手指引</span><span>约 5 分钟</span></div>
+          <h3>午夜消魄免手札记录格式的推荐写法</h3>
+          <p>用时间、地点、情绪三维度记录，能显著降低中后期回溯线索的成本，建议开局就统一格式。</p>
+          <div class="guide-foot">
+            <button class="like-btn" data-likes="52">♡ <span>52</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的攻略，试试更短的关键词或切换分类。</div>
+    </div>
+  </section>
+
+  <!-- 角色图鉴 -->
+  <section id="chars">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Characters</span>
+        <h2>午夜消魄免角色图鉴</h2>
+        <p>角色的性格与视角直接影响谜题的默认观察角度。午夜消魄免中每位角色都拥有独立的时段偏好与线索敏感度，选择合适的角色会让同一段剧情呈现出不同的信息密度。</p>
+      </div>
+      <div class="char-grid">
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="午夜消魄免角色岚雨夜班值守形象">
+          <div class="char-body">
+            <span class="char-tag">夜班值守</span>
+            <h3>岚</h3>
+            <p>对便利店与小票线索极为敏感，适合承担前期信息采集任务。</p>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="午夜消魄免角色陆序城区巡查形象">
+          <div class="char-body">
+            <span class="char-tag">城区巡查</span>
+            <h3>陆序</h3>
+            <p>擅长解读广播与交通时刻，在地铁末班段能提前预判时段窗口。</p>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="午夜消魄免角色祁夜手札记录者形象">
+          <div class="char-body">
+            <span class="char-tag">手札记录者</span>
+            <h3>祁夜</h3>
+            <p>整理逻辑清晰，能把散乱线索压缩为有效的推理路径，适合新手。</p>
+          </div>
+        </article>
+        <article class="card char">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=70" alt="午夜消魄免角色时安声音分析师形象">
+          <div class="char-body">
+            <span class="char-tag">声音分析</span>
+            <h3>时安</h3>
+            <p>依靠环境音拆解谜题，速通玩家常选角色，对耳机设备有一定要求。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">News</span>
+        <h2>午夜消魄免更新资讯与数据观察</h2>
+        <p>这里汇总午夜消魄免近期版本调整、玩家社区反馈与实测数据，帮助你在下一次深夜登录前做到心里有数。</p>
+      </div>
+      <div class="news-list">
+        <div class="card">
+          <article class="news-item">
+            <time datetime="2026-12-02">12-02</time>
+            <div>
+              <h3>冬季版本调整：三号街区线索密度上调</h3>
+              <p>午夜消魄免在本次更新中提高了便利店与街灯区域的线索关联强度，新手卡关率下降明显，同时保留原有时间窗口设计。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-27">11-27</time>
+            <div>
+              <h3>双人手札同步功能上线</h3>
+              <p>午夜消魄免新增手札共享，两位玩家的笔迹可分别标记，联机队伍在复盘阶段效率显著提升。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-19">11-19</time>
+            <div>
+              <h3>声音指引精度优化</h3>
+              <p>针对耳机听感差异，午夜消魄免对空调外机与虫鸣间隔做了重新混音，低音量环境下仍可分辨。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-08">11-08</time>
+            <div>
+              <h3>社区速通成绩刷新</h3>
+              <p>本月午夜消魄免主线速通纪录被压缩至一小时四十分钟，路线压缩主要发生在末班地铁段。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="card side-card">
+          <h3 style="margin-bottom:.2rem;color:#fff">玩家数据速览</h3>
+          <div class="row"><span>平均单次夜间时长</span><b>58 分钟</b></div>
+          <div class="row"><span>最热场景</span><b>三号街区</b></div>
+          <div class="row"><span>最受欢迎角色</span><b>祁夜</b></div>
+          <div class="row"><span>联机完成率</span><b>73%</b></div>
+          <div class="row"><span>平均卡关次数</span><b>2.4 次</b></div>
+          <div class="socials">
+            <button type="button" data-toast="已将链接复制到剪贴板">复制链接</button>
+            <button type="button" data-toast="分享内容已准备好，可发送给好友">分享</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>午夜消魄免常见问题</h2>
+        <p>整理自玩家社区反馈最集中的问题，点击任意一条可展开查看完整说明。</p>
+      </div>
+      <div>
+        <details class="faq-item">
+          <summary class="faq-q">午夜消魄免需要一直在线吗？<span class="arrow">▾</span></summary>
+          <div class="faq-a"><p>单人的基础谜题支持离线进行，但时段窗口与手札同步需要联网确认。若中途断线，已完成进度会保留在本地，重新连接后自动合并。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">第一次玩午夜消魄免应该从哪一关开始？<span class="arrow">▾</span></summary>
+          <div class="faq-a"><p>建议从三号街区的开场流程进入，按街灯编号顺序完成三条基础线索即可建立对机制的理解，不必急着推进主线。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">错过某个时间节点会影响后续线索吗？<span class="arrow">▾</span></summary>
+          <div class="faq-a"><p>不会卡死流程。午夜消魄免把线索设计为双向关联，错过窗口只会改变线索的排列顺序，玩家仍可通过其他入口重新观察。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">双人联机时看不到对方的视角怎么办？<span class="arrow">▾</span></summary>
+          <div class="faq-a"><p>这是正常设计，两人的信息本身并不重合。请使用手札共享与标记系统交换关键方位，再对照各自的记录完成拼合。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">声音指引对设备有要求吗？<span class="arrow">▾</span></summary>
+          <div class="faq-a"><p>建议使用立体声耳机。午夜消魄免在冬季版本中已重新混音，普通手机扬声器也能识别主要节拍，但细节判断仍以耳机为准。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 style="margin-bottom:.4rem">今晚，从午夜消魄免开始</h2>
+          <p style="margin:0">把城市的夜色拆成可解的谜题，用一份手札记录你的睡眠之外的清醒时刻。欢迎加入午夜消魄免玩家社区，一起交换路线与发现。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" type="button" id="openSubmit">投稿你的攻略</button>
+          <a class="btn btn-ghost" href="#guides">回到攻略列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>午夜消魄免</h4>
+        <p style="font-size:.86rem;margin:0">午夜消魄免品牌官网，专注夜间沉浸解谜体验与玩家社区内容，提供玩法解析、攻略路线与版本资讯。</p>
+        <div class="socials">
+          <button type="button" data-toast="已将午夜消魄免官网链接复制到剪贴板">复制官网链接</button>
+          <button type="button" data-toast="分享提示已发送">分享给好友</button>
+        </div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">玩法概览</a></li>
+          <li><a href="#guides">攻略路线</a></li>
+          <li><a href="#chars">角色图鉴</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>午夜消魄免热门关键词</h4>
+        <ul>
+          <li><a href="#guides">午夜消魄免攻略</a></li>
+          <li><a href="#about">午夜消魄免玩法</a></li>
+          <li><a href="#chars">午夜消魄免角色图鉴</a></li>
+          <li><a href="#news">午夜消魄免更新</a></li>
+          <li><a href="#faq">午夜消魄免常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 午夜消魄免 工作室 · 保留所有权利</span>
+      <span>页面内容为午夜消魄免品牌展示，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿你的午夜消魄免攻略</h3>
+    <p style="font-size:.88rem">分享你的路线、谜题解法或联机心得，我们会挑选优质内容收录进午夜消魄免攻略区。</p>
+    <form id="submitForm">
+      <input type="text" name="title" placeholder="攻略标题" required>
+      <textarea name="content" placeholder="简单描述你的路线与关键技巧…" required></textarea>
+      <button class="btn btn-primary" type="submit" style="justify-content:center">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var navList = document.querySelector('#mainNav ul');
+  menuBtn.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 回到顶部 + 进度条
+  var toTop = document.getElementById('toTop');
+  var progress = document.getElementById('progress');
+  window.addEventListener('scroll', function(){
+    var sc = window.scrollY || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (sc / h) * 100 : 0) + '%';
+    toTop.classList.toggle('show', sc > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast(btn.getAttribute('data-toast'));
+      if(btn.textContent.indexOf('复制') > -1 && navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).catch(function(){});
+      }
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var active = btn.classList.toggle('active');
+      var num = active ? base + 1 : base;
+      btn.innerHTML = (active ? '♥ ' : '♡ ') + '<span>' + num + '</span>';
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入午夜消魄免收藏夹' : '已取消收藏');
+    });
+  });
+
+  // 分类筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideGrid .guide'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKw = (!kw || text.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 投稿弹窗
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('投稿已提交，感谢你的午夜消魄免攻略分享');
+  });
+})();
+</script>
+</body>
+</html>
